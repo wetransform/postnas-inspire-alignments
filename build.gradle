@@ -883,5 +883,5 @@ distributions {
 }
 
 wrapper {
-  gradleVersion = 'v4.4.0'
+  gradleVersion = '9.9.4'
 }
